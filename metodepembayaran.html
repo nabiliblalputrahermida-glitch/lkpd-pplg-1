@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charseete="'UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <script>
+        let member = prompt ("masukan jenis member")
+        let totalbelanja = Number(prompt("masukan total belanja"))
+        let metodepembayaran = prompt ("masukan jenis pembayaran")
+        let totalbelanjaakhir = 0
+        let diskon = 0
+        let totaldiskon = 0
+        let biayaadmin = 0
+        //untuk mencari member dan diskon//
+        if (member === "GOLD"){
+            if(totalbelanja > 300000){
+                diskon = 0.2; 
+            }else if(totalbelanja < 300000){
+                diskon = 0.15;
+            } 
+        }else if (member === "SILVER"){
+            diskon = 0.1;
+        }else{
+            diskon = 0.05;
+        }
+        //hitung diskon //
+        totaldiskon = totalbelanja * diskon
+        totalbelanjaakhir = totalbelanja - totaldiskon
+        
+        // tentukan metode pembayaran//
+        switch(metodepembayaran){
+            case "E-wallet" :
+                biayaadmin = 1000
+                break ;
+            case "Tf":
+                biayaadmin = 5000; 
+                break;
+            case "Qris" :
+                biayaadmin = 2000;
+                break
+            default:
+                biayaadmin = 0;       
+        }
+        
+        alert ("===========STRUK TOKO ONLINE==========" + "\n"+
+            "member / non member  : " + member + "\n" +
+            "terkena diskon       : " + diskon + "\n" +
+            "metode pembayaran    : " + metodepembayaran + "\n" +
+            "terkena baiaya admin : " + biayaadmin + "\n"+
+            "total belanja akhir yang harus dibayar :" + totalbelanjaakhir + "\n"
+        )
+
+
+
+
+
+     </script>
+</body>
+</html>

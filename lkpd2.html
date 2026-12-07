@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+     //    // SOAL NO 1 - GAJI KARYAWAN
+     //    try {
+     //        let nama = prompt("Masukkan nama pegawai");
+     //        let gajipokok = Number(prompt("Masukkan gaji"));
+
+     //        if (nama === null || nama.trim() === "" || !Number.isFinite(gajipokok)) {
+     //            throw "Input tidak valid!";
+     //        }
+
+     //        let tunj = gajipokok * 0.2;
+     //        let pajak = (gajipokok + tunj) * 0.15;
+     //        let gajibersih = gajipokok + tunj - pajak;
+
+     //        alert("========= Gaji Karyawan =========\n" +
+     //            "Nama pegawai: " + nama + "\n" +
+     //            "Tunjangan pegawai: " + tunj + "\n" +
+     //            "Pajak karyawan: " + pajak + "\n" +
+     //            "Gaji bersih pegawai: " + gajibersih + "\n"
+     //        );
+     //    }
+     //    catch (error) {
+     //        alert("Terjadi kesalahan: " + error);
+     //    }
+
+
+     //    // SOAL NO 2 - TOTAL DETIK
+     //    try {
+     //        let jam = Number(prompt("Masukkan jam"));
+     //        let menit = Number(prompt("Masukkan menit"));
+     //        let detik = Number(prompt("Masukkan detik"));
+
+     //        if (!Number.isInteger(jam) || !Number.isInteger(menit) || !Number.isInteger(detik) ||
+     //            jam < 0 || menit < 0 || detik < 0) {
+     //            throw "Input waktu tidak valid!";
+     //        }
+
+     //        let hitungjam = jam * 3600;
+     //        let hitungmenit = menit * 60;
+     //        let hitungtotaldetik = hitungjam + hitungmenit + detik;
+
+     //        alert("========= Total Detik ==========\n" +
+     //            "Total detik: " + hitungtotaldetik
+     //        );
+     //    }
+     //    catch (error) {
+     //        alert("Terjadi kesalahan: " + error);
+     //    }
+
+
+        // SOAL NO 3 - DETIK MENJADI JAM, MENIT, DETIK
+        try {
+            let totaldetik = Number(prompt("Masukkan total detik"));
+
+            if (!Number.isInteger(totaldetik) || totaldetik < 0) {
+                throw "Total detik tidak valid!";
+            }
+
+            // Mencari jam
+            let jam = Math.floor(totaldetik / 3600);
+            let hitungsisadetikjam = totaldetik % 3600;
+
+            let menit = Math.floor(hitungsisadetikjam / 60);
+            let hitungsisadetikmenit = hitungsisadetikjam % 60;
+
+            alert("========== Hitung Detik Menjadi Jam Menit Detik ==========\n" +
+                "Jam = " + jam + "\n" +
+                "Menit = " + menit + "\n" +
+                "Sisa detik = " + hitungsisadetikmenit + "\n"
+            );
+        }
+        catch (error) {
+            alert("Terjadi kesalahan: " + error);
+        }
+
+    </script>
+</body>
+</html>

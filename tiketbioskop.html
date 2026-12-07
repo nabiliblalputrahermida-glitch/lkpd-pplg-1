@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charseete="'UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Document</title>
+</head>
+<body>
+     <script>
+        //tiket bioskop//
+        //switch case pemilihan film jenis film, kode, harga
+        let film = prompt ("masukan kode film")
+        let nama = 0 
+        let harga = 0
+        let jenisstudio = prompt ("masukan jenis studio : regular/premium/vip")
+        let metodepembayaran = 0
+        let biayaadmin = 0
+        let jumlahtiket = Number(prompt("masukan jumlah tiket"))
+        let diskon = 0
+
+        switch (film){
+            case "kode 1" :film 
+                nama = "petualangan galaxy"
+                harga = 35000
+            break;
+            case "kode 2" :film 
+                nama = ""
+                harga = 40000
+            break;
+            case "kode 3" :film 
+                nama = ""
+                harga = 100
+            break;
+            case "kode 4" :film
+                nama = "mama"
+                harga = 100
+            break;
+            default : 
+                nama = "film tidak diperlukan"
+        }
+        //switch case studio, kode, jenis studi, biaya tiket
+        switch (jenisstudio){
+            case"code 2" : 
+                nama = "reguler"
+                harga = 20000
+            break;
+            case"code 2" : 
+                nama = "premium"
+                harga = 20000
+            break;
+             case"code 2" : 
+                nama = "vip"
+                harga = 20000
+            break;
+
+        }   
+        //switch case jenis pembayaran
+        //hitung jumlah tiket yg terjual dikali harga tiiket
+        let hitunghargatiket = jumlahtiket * harga
+        //if else jumlah tiket mendapatkan diskon
+        if (jumlahtiket > 5){
+            diskon = 0.1
+        } else {
+            diskon = 0
+        }
+        //hitung diskon//
+    let hitungdiskon = hitunghargatiket * diskon
+        //hitung harga setelah diskon
+    let hitunghargasetelahdiskon = hitunghargatiket - hitungdiskon
+        //hitung diskon tambahan
+    if (hitunghargasetelahdiskon > 300000){
+        let diskontambahan = hitunghargasetelahdiskon + 25000
+    } else { 
+        hitunghargasetelahdiskon
+    }
+
+          //switch case jenis pembayaran
+        switch(metodepembayaran){
+            case "E-wallet" :
+                biayaadmin = 1000
+                break ;
+            case "Tf":
+                biayaadmin = 5000; 
+                break;
+            case "Qris" :
+                biayaadmin = 2000;
+                break
+            default:
+                biayaadmin = 0; 
+        }
+
+        //total harga//
+        let totalbayarakhir = hitunghargasetelahdiskon 
+
+
+     </script>
+</body>
+</html>

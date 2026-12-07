@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <script>
+    //no 1
+//         function cariJuara() {
+//     let juara = "Tidak ada";
+//     let max = 0;
+
+//     for (let i = 1; i <= 15; i++) {
+//         let nama = prompt("Siswa " + i + " - Nama:");
+//         let mtk = Number(prompt("MTK:"));
+//         let indo = Number(prompt("INDO:"));
+//         let ingg = Number(prompt("INGG:"));
+//         let dpk = Number(prompt("DPK:"));
+//         let agama = Number(prompt("Agama:"));
+//         let hadir = Number(prompt("Kehadiran (%):"));
+
+//         let total = mtk + indo + ingg + dpk + agama;
+
+//         if (total >= 475 && hadir === 100) {
+//             alert(nama + " Memenuhi Syarat!");
+//             if (total > max) {
+//                 max = total;
+//                 juara = nama;
+//             }
+//         } else {
+//             alert(nama + " Tidak Memenuhi Syarat.");
+//         }
+//     }
+
+//     alert("Juara Kelas: " + juara);
+// }
+// cariJuara()
+
+//no 2
+function hitungTiket() {
+            let hargaVIP = 100000;
+            let hargaEksekutif = 75000;
+            let hargaEkonomi = 50000;
+
+            let terjualVIP = Number(prompt("Masukkan jumlah tiket VIP terjual (maks 50):")) || 0;
+            let terjualEksekutif = Number(prompt("Masukkan jumlah tiket Eksekutif terjual (maks 50):")) || 0;
+            let terjualEkonomi = Number(prompt("Masukkan jumlah tiket Ekonomi terjual (maks 50):")) || 0;
+
+            let persenVIP;
+            if (terjualVIP >= 35) {
+                persenVIP = 0.25;
+            } else if (terjualVIP >= 20) {
+                persenVIP = 0.15;
+            } else {
+                persenVIP = 0.05;
+            }
+
+            let persenEksekutif;
+            if (terjualEksekutif >= 40) {
+                persenEksekutif = 0.20;
+            } else if (terjualEksekutif >= 20) {
+                persenEksekutif = 0.10;
+            } else {
+                persenEksekutif = 0.02;
+            }
+
+            let persenEkonomi = 0.07;
+
+            let untungVIP = (terjualVIP * hargaVIP) * persenVIP;
+            let untungEksekutif = (terjualEksekutif * hargaEksekutif) * persenEksekutif;
+            let untungEkonomi = (terjualEkonomi * hargaEkonomi) * persenEkonomi;
+
+            let totalTiket = terjualVIP + terjualEksekutif + terjualEkonomi;
+            let totalUntung = untungVIP + untungEksekutif + untungEkonomi;
+
+            alert(
+                "=== HASIL PENJUALAN ===\n\n" +
+                "Tiket VIP: " + terjualVIP + " | Untung: Rp " + untungVIP + "\n" +
+                "Tiket Eksekutif: " + terjualEksekutif + " | Untung: Rp " + untungEksekutif + "\n" +
+                "Tiket Ekonomi: " + terjualEkonomi + " | Untung: Rp " + untungEkonomi + "\n\n" +
+                "Total Tiket Terjual: " + totalTiket + "\n" +
+                "Total Keuntungan: Rp " + totalUntung
+            );
+        }hitungTiket()
+    </script>
+ </body>
+ </html>

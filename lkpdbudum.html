@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //no 3//
+        // let angka = Number(prompt("masukan angka"))
+        // if (angka == 0){
+        //     alert ("Lampu mati")
+        // }else if (angka == 1){
+        //     alert ("Lampu nyala")
+        // }else {
+        //     alert ("Tidak Valid")
+        // }
+        
+        //no 4
+        // let total = 0;
+        // let jumlah_barang = 3;
+
+        // try {
+        //     for (let i = 1; i <= jumlah_barang; i++) {
+        //         let inputHarga = prompt("Masukkan harga barang ke-" + i);
+                
+        //         if (inputHarga === null) {
+        //             throw new Error("Input dibatalkan oleh pengguna.");
+        //         }
+        //         let harga = Number(inputHarga)
+        //         if (isNaN(harga) || harga < 0) {
+        //             throw new Error("Harga yang dimasukkan tidak valid!");
+        //         }
+
+        //         total += harga;
+        //     }
+        //     let bayar;
+        //     if (total > 100000) {
+        //         bayar = total - (total * 0.10); 
+        //     } else {
+        //         bayar = total;
+        //     }
+        //     alert("Total belanja: Rp. " + total + "\nTotal harga yang harus dibayar: Rp. " + bayar);
+        // } catch (error) {
+        //     alert("Terjadi kesalahan: " + error.message);
+        // }
+
+        //no 5
+        // let jam = Number(prompt("masukan jam lembur"))
+        // if (jam < 6) {
+        //     alert("Gaji lembur: Rp. 100.000");
+        // } else if (jam == 6) {
+        //     alert("Gaji lembur: Rp. 200.000");
+        // } else {
+        //     alert("Gaji lembur: Rp. 300.000");
+        // }
+        
+        //no 6
+        let air = Number(prompt("Masukkan tinggi air (dalam meter)"));
+
+        if (air <= 500.0) {
+            alert("Status: AMAN");
+        } else if (air > 500.0 && air <= 600.0) {
+            alert("Status: WASPADA");
+        } else if (air > 600.0 && air <= 650.0) {
+            alert("Status: SIAGA 2");
+        } else {
+            alert("Status: SIAGA 1");
+        }
+    </script>
+</body>
+</html>
